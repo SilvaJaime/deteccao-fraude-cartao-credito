@@ -30,7 +30,7 @@ Para lidar com o desbalanceamento durante o treino, foram aplicados pesos invers
 * **O que o SHAP mostrou:** As variáveis anonimizadas **[ex: V14, V17, V12 e V10]** exerceram o maior impacto nas predições. Valores fortemente negativos em `V14` e `V17` empurraram a probabilidade da transação para a classe fraude.
 
 ## 5. Evoluções Implementadas em Relação ao Baseline
-* [Descreva aqui o que você adicionou ou modificou — por exemplo: criação da feature de hora do dia a partir de `Time`, teste com `SMOTE` ou análise de custo financeiro dos erros].
+
 
 ## Como Executar
 1. Abra o arquivo `.ipynb` presente neste repositório diretamente no **Google Colab**.
